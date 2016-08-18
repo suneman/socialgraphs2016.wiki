@@ -1,0 +1,1 @@
+This page simply contains the course overview
