@@ -11,6 +11,3 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. We also have some fun with the Twitter API. In case the link below doesn't work, you can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb), but the videos won't display properly (note, this file is still being developed).
   - _Reading_: Read through chapter 1 of _Mining the Social Web, 2nd Edition_ (MTSW2e) by Matthew A. Russell. We will focus on content up to page 29, so you can skim the rest.
 > The first chapter of the book is available for free. You can get it [**here**](https://github.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition).
-
-> _Reading_: Read through chapter 1 of _Mining the Social Web, 2nd Edition_ (MTSW2e) by Matthew A. Russell. We will focus on content up to page 29, so you can skim the rest.
-> The first chapter of the book is available for free. You can get it [**here**](https://github.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition).
