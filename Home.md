@@ -6,5 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
-* [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb), but the videos won't display properly (note, this file is still being developed).
+* [Before week 1](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/lectures/How_To_Take_This_Class.ipynb). In case the link below doesn't work, you can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb), but the videos won't display properly (note, this file is still being developed).
+
+* [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. We also have some fun with the Twitter API. In case the link below doesn't work, you can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb), but the videos won't display properly (note, this file is still being developed).
   - Reading: *Data Science from Scratch* Chapter 1-3
