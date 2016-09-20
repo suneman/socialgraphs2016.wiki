@@ -37,7 +37,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 
 * For the delivery:
 
-> give the file any name, e.g. `Assignment1.ipynb`
+> give the file any name, e.g. `Assignment1.ipynb` (it will be anonymized by the system anyway)
 > 
 > **make sure that your code runs and renders all images, prints, etc before you save your file and upload**. We recommend restarting the kernel under 'Kernel' and then clicking Cell --\> Run all before uploading. 
 > 
