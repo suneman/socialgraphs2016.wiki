@@ -41,7 +41,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 > 
 > **make sure that your code runs and renders all images, prints, etc before you save your file and upload**. We recommend restarting the kernel under 'Kernel' and then clicking Cell --\> Run all before uploading. 
 > 
-> double check that your file renders correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/) (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
+> double check that your file renders correctly before you upload it to [http://peergrade.io/](http://peergrade.io/). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 > 
 
 * Remember that the Notebook should be anonymous, so don't include your name and student ID.
