@@ -59,8 +59,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 The first part of the final project is **a 3 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (what is the idea?, why is it interesting? which datasets did you need to explore the idea?, how did you download them)
-* An outline on the elements you'll need to get to your goal. 
-* The implementation plan. 
+* An outline on the elements you'll need to get to your goal & the implementation plan..  
 * A walk-through of your preliminary data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
