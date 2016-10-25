@@ -7,8 +7,8 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Peergrading due*: Tuesday Sept 27th, 2016 at 23:55.
 * Assignment 2
   - *Posted*: During lecture 8.
-  - *Due*: Sunday Oct 30th, 2016 at 23:55.
-  - *Peergrading due*: Tuesday Nov 1st, 2016 at 23:55.
+  - *Due*: Tuesday Nov 1st, 2016 at 23:55.
+  - *Peergrading due*: Tuesday Nov 8th, 2016 at 23:55.
 * Project Assignment A
   - *Due*: Tuesday Nov 15th, 2016 at 23:55.
   - *Peergrading due*: Friday Nov 18th, 2016 at 23:55.
