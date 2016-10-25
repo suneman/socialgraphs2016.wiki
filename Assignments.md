@@ -54,7 +54,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
 
-#### Project Assignment A 
+# Project Assignment A 
 
 The first part of the final project is **a 3 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following
 
