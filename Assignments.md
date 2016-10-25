@@ -68,6 +68,8 @@ The first part of the final project is **a 3 minute movie**, which should explai
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
+I've put some example videos here for your viewing pleasure https://github.com/suneman/socialgraphs2016/wiki/Videos
+
 > Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
