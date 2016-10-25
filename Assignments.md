@@ -1,5 +1,5 @@
 This page contains information about the assignments and final project. 
-## Timeline
+# Timeline
 One important thing is (of course) when the various assignments are due. Below is an overview
 * Assignment 1
   - *Posted*: During lecture 4.
@@ -16,14 +16,14 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Due*: Wednesday Dec 7th, 2016 at 23:55
   - *Peergrading due*: Wednesday Dec 14th, 2016 at 23:55.
 
-## Assignment 1 & 2
+# Assignment 1 & 2
 
 The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (IPython notebooks), summarizing the work contained in exercises preceding it. 
 
 * Assignment 1 is available [**here**](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/assignments/Assignment1.ipynb). (**_see details regarding Formalia below_**) 
 * Assignment 2 will be available [**here**](). (**_see details regarding Formalia below_**) 
 
-### Groups
+## Groups
 
 * Assignments should be handed in in groups.
 * Groups should have 3 members.
@@ -31,7 +31,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * All group members should be familiar with every aspect of the assignment. That means, that you can split up the writing, etc, but everyone in the group should be able to solve every exercise. If there's an exercise that you can't solve, talk to your fellow group members, the professor, or one of the TAs about how it's done ... otherwise, you will be missing out.
 * It is possible to have fewer than 3 group members, but we judge all reports the same, so being 3 in a group decreases the amount of writing you have to do.
 
-### Formalia regarding assignment 1-2
+## Formalia regarding assignment 1-2
 
 _We will be grading your .ipynb file, it should be uploaded via [http://peergrade.io/](http://peergrade.io/)_
 
@@ -69,8 +69,50 @@ The first part of the final project is **a 3 minute movie**, which should explai
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
-
 > Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
 Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
+
+# Project Assignment B
+
+The deliverables for the Final project will be
+
+* **A website**. The website should contain your analysis, it should tell the story about the data that you're interested in getting across. The website should not be technical, but rather aim at using visualization and explanation to get your insights across to a non-scientific reader.
+* **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected this particular dataset, explanations of your choices regarding network analysis, etc. You should link to the notebook from the site. 
+
+The idea is that you can create much more complex, fun and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. (Also, it'll hopefully be something cool you can show your friends <-- sorry, I know I'm a nerd).
+
+## More about the website
+
+This part of the assignment is quite free. The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. It can be as simple as an oldfashioned static web-page, and as complicated as you want it to be. Let your creativity run wild (but keep in mind that this is not a coding class - we care mostly about content and analysis).
+
+The website should be self-contained and tell the story of your dataset without the need for the _Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
+
+* The page should say clearly what the dataset is and give the reader some idea of its most important properties (kind of *Project Assignment A*-style).
+* The page should contain your network and text analysis (that's the main part).
+* There should be download options for data sets (so the user can play around).
+* You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
+
+For hosting, I recommend using your DTU website or [github pages](https://pages.github.com/).
+
+## More on the explainer notebook
+
+The notebook should contain your analysis and code. Please structure it into the following 5 sections
+
+1. Motivation 
+  - What is your dataset? 
+  - Why did you choose this/these particular dataset(s)? 
+  - What was your goal for the end user's experience? 
+2. Basic stats. Let's understand the dataset better
+  - Write about your choices in data cleaning and preprocessing
+  - Write a short section that discusses the dataset stats (here you can recycle the work you did for Project Assignment A)
+3. Theory. Which theoretical tools did you use? 
+  - Describe which network science tools and data analysis strategies you've used, how those network science measures work, and why the tools you've chosen are right for the problem you're solving. 
+  - Talk about how you've worked with text, including regular expressions, unicode, etc.
+4. Discussion. Think critically about your creation 
+  - What went well?, 
+  - What is still missing? What could be improved?, Why? 
+
+Some additional notes:
+* Make sure that you use references when they're needed and follow academic standards.
