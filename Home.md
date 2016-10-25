@@ -36,4 +36,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
  - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
  - ***Reading III***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
 
-* [Week 8: NLTK II, A mixed bag of savory treats](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/lectures/Week8.ipynb). This week is about putting network science and text analysis together to understand how humans navigate Wikipedia to find information. There is no reading, just fun and data analysis! 
+* [Week 8: NLTK III, Networks and text, all together](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/lectures/Week8.ipynb). This week is about putting network science and text analysis together to understand how humans navigate Wikipedia to find information. There is no reading, just fun and data analysis! 
