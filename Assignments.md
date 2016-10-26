@@ -54,7 +54,25 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
 
-# Project Assignment A 
+# Project Assignments Overview 
+
+The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off what you can do.
+
+Here are some example datasets that it might be fun to work with
+
+* Specialized wikis for whatever you're into. E.g. 
+   * [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
+   * [Game of Thrones Wiki](http://gameofthrones.wikia.com/wiki/Game_of_Thrones_Wiki)
+   * [Simpson's Wiki](http://simpsons.wikia.com/wiki/Simpsons_Wiki) or one of the other Simpson's wikis.
+   * [Bruce base](https://brucebase.wikispaces.com/)
+   * Etc, etc.
+* IMDb (networks of movies connected by actors), reviews of movies, movie durations, etc.
+* [Wikileaks](https://wikileaks.org/index.en.html)
+* [Twitter](https://twitter.com)
+* More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
+* And _new ideas are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
+
+## Project Assignment A 
 
 The first part of the final project is **a 3 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following
 
@@ -75,7 +93,7 @@ I've put some example videos here for your viewing pleasure https://github.com/s
 
 Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
 
-# Project Assignment B
+## Project Assignment B
 
 The deliverables for the Final project will be
 
