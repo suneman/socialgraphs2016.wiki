@@ -72,6 +72,8 @@ Here are some example datasets that it might be fun to work with
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
 * And _new ideas are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
 
+You will be working together in groups just as for the first two assignments.
+
 ## Project Assignment A 
 
 The first part of the final project is **a 3 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following
