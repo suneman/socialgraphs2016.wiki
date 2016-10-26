@@ -6,6 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Assignments**
 * Assignment 1 now posted. Find it [here](http://nbviewer.ipython.org/github/suneman/socialgraphs2016/blob/master/assignments/Assignment1.ipynb)
+* Assignment 1 now posted. Find it [here](http://nbviewer.jupyter.org/github/suneman/socialgraphs2016/blob/master/assignments/Assignment2.ipynb)
 
 **Exercises**
 
