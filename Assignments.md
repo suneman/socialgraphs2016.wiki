@@ -11,7 +11,7 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Peergrading due*: Tuesday Nov 8th, 2016 at 23:55.
 * Project Assignment A
   - *Due*: Tuesday Nov 15th, 2016 at 23:55.
-  - *Peergrading due*: Friday Nov 18th, 2016 at 23:55.
+  - *Peergrading due*: Tuesday Nov 22nd, 2016 at 23:55.
 * Project Assignment B
   - *Due*: Wednesday Dec 7th, 2016 at 23:55
   - *Peergrading due*: Wednesday Dec 14th, 2016 at 23:55.
