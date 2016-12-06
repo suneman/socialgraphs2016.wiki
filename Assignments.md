@@ -143,15 +143,15 @@ I imagine *Part 3: Tools, theory and analysis* as the central part of the assign
 
 * Explain the overall idea
 * Analysis step 1
-   1) explain what you're interested in
-   2) explain the tool
-   3) apply the tool
-   4) discuss the outcome
+   1. explain what you're interested in
+   2. explain the tool
+   3. apply the tool
+   4. discuss the outcome
 * Analysis step 2
-   1) explain what you're interested in
-   2) explain the tool
-   3) apply the tool
-   4) discuss the outcome
+   1. explain what you're interested in
+   2. explain the tool
+   3. apply the tool
+   4. discuss the outcome
 * Analysis step 3, 
-... and so on until the analysis is done
+   - ... and so on until the analysis is done
 
