@@ -136,5 +136,22 @@ The notebook should contain your analysis and code. Please structure it into the
   - What went well?, 
   - What is still missing? What could be improved?, Why? 
 
-Some additional notes:
-* Make sure that you use references when they're needed and follow academic standards.
+#### Some additional notes:
+Make sure that you use references when they're needed and follow academic standards.
+
+I imagine *Part 3: Tools, theory and analysis* as the central part of the assignment, where you basically go through the steps in the analysis. So the structure this part would be something like
+
+* Explain the overall idea
+* Analysis step 1
+   1) explain what you're interested in
+   2) explain the tool
+   3) apply the tool
+   4) discuss the outcome
+* Analysis step 2
+   1) explain what you're interested in
+   2) explain the tool
+   3) apply the tool
+   4) discuss the outcome
+* Analysis step 3, 
+... and so on until the analysis is done
+
