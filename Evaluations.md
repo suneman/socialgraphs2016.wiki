@@ -6,7 +6,7 @@ I strongly believe that you should be solving complex problems. Problems that ha
 
 This class, however, has around 100 students. So how do we give you good feedback? The answer is peer evaluations. By crowd-sourcing evaluations, you guys can get feedback on your work quickly and with quality that's about as high as you'd get from TA's. There are lots of pro/cons related and I discuss those elsewhere on these pages.
 
-But an important thing to realize is that how your peers evaluated you *does not determine your grade*! (We do look at the quality of your peer evaluations and that does play into the grade, see below).
+But an important thing to realize is that *how your peers evaluated you *does not determine your grade**! (We do look at the quality of your peer evaluations and that does play into the grade, see below).
 
 ### 2) So how does the grade come about?
 
