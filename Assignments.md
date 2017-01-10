@@ -70,7 +70,7 @@ Here are some example datasets that it might be fun to work with
 * [Wikileaks](https://wikileaks.org/index.en.html)
 * [Twitter](https://twitter.com)
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
-* And _new ideas are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
+* And _new ideas for datasets are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
 
 You will be working together in groups just as for the first two assignments.
 
