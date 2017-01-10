@@ -86,7 +86,7 @@ The first part of the final project is **a 3 minute movie**, which should explai
   - What is the text you will be analyzing?
   - How will you tie the two together?
 
-But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
+But other than that, there are no constraints on the video format. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
 I've put some example videos here for your viewing pleasure https://github.com/suneman/socialgraphs2016/wiki/Videos
 
